@@ -1,5 +1,3 @@
-# System Monitoring with Prometheus and Grafana
-
 This guide covers the complete setup of a monitoring system using Prometheus, Grafana, and Node Exporter.
 
 ## Table of Contents
